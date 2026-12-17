@@ -4,7 +4,7 @@ This repository contains multi-band photometric observations of **Gaia21ccu**, a
 
 The data accompany the microlensing analysis presented in:
 
-**Tsapras et al., *The curious case of microlensing event Gaia21ccu: A binary-lens event in the Galactic Plane with complex post-peak features*** (Astronomy & Astrophysics, manuscript under revision).
+**Tsapras et al., *The curious case of microlensing event Gaia21ccu: A binary-lens event in the Galactic Plane with complex post-peak features*** (Astronomy & Astrophysics, accepted).
 
 The light curves are provided to facilitate independent microlensing modelling and further analysis.
 
@@ -56,3 +56,4 @@ If you use these data in a publication, please cite the Gaia21ccu paper and ackn
 **Repository:** https://github.com/ytsapras/Gaia21ccu-data
 
 The full bibliographic reference will be updated following publication.
+[arXiv link](https://arxiv.org/abs/2612.13235)
