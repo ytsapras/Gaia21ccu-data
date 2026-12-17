@@ -1,6 +1,7 @@
 # Gaia21ccu — Photometric Light Curves
 
-This repository contains multi-band photometric observations of **Gaia21ccu**, a long-duration binary gravitational microlensing event observed towards the Galactic plane.
+This repository contains multi-band photometric observations of **Gaia21ccu**, a long-duration binary gravitational microlensing event observed towards the Galactic plane (α, δ)J2000 = (09h31m50.90s
+, −55◦17′57.23′′).
 
 The data accompany the microlensing analysis presented in:
 
